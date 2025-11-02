@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Mahasiswa Berprestasi</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #f0f8ff, #e0e0f8);
+      color: #333;
+      padding: 40px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 30px;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 90%;
+      margin: 0 auto;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    caption {
+      caption-side: top;
+      font-size: 1.2em;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    th, td {
+      border: 1px solid #aaa;
+      padding: 10px;
+      text-align: center;
+    }
+
+    thead {
+      background-color: #4a90e2;
+      color: white;
+    }
+
+    tfoot {
+      background-color: #f1f1f1;
+      font-weight: bold;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    tbody tr:nth-child(odd) {
+      background-color: #ffffff;
+    }
+
+    tbody tr:hover {
+      background-color: #dceeff;
+      transition: 0.3s;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Daftar Mahasiswa Berprestasi Universitas Bengkulu 2025</h1>
+
+  <table border="1" cellspacing="0" cellpadding="8">
+    <caption>Data Mahasiswa Berprestasi</caption>
+
+    <thead>
+      <tr>
+        <th scope="col">No</th>
+        <th scope="col">Nama Mahasiswa</th>
+        <th scope="col">Program Studi</th>
+        <th scope="col">IPK</th>
+        <th scope="col">Prestasi</th>
+        <th scope="col">Tahun</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <th scope="row">1</th>
+        <td>Budi Santoso</td>
+        <td rowspan="2">Informatika</td>
+        <td rowspan="2">3.95</td>
+        <td>Juara 1 Hackathon Nasional</td>
+        <td>2025</td>
+      </tr>
+      <tr>
+        <th scope="row">2</th>
+        <td>Dimas Pratama</td>
+        <td>Asisten Dosen Terbaik</td>
+        <td>2025</td>
+      </tr>
+      <tr>
+        <th scope="row">3</th>
+        <td>Sari Putri</td>
+        <td>Sistem Informasi</td>
+        <td>3.88</td>
+        <td>Juara 2 Lomba UI/UX Nasional</td>
+        <td>2024</td>
+      </tr>
+      <tr>
+        <th scope="row">4</th>
+        <td>Nita Ayuningtyas</td>
+        <td>Teknik Komputer</td>
+        <td>3.62</td>
+        <td>Olimpiade Sains Nasional</td>
+        <td>2024</td>
+      </tr>
+      <tr>
+        <th scope="row">5</th>
+        <td>Rafi Ramadhan</td>
+        <td>Informatika</td>
+        <td>3.50</td>
+        <td>Lomba Robotik Nasional</td>
+        <td>2025</td>
+      </tr>
+    </tbody>
+
+    <tfoot>
+      <tr>
+        <td colspan="6">Total Mahasiswa: 5</td>
+      </tr>
+    </tfoot>
+  </table>
+
+</body>
+</html>
